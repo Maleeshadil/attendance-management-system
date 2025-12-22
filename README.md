@@ -1,4 +1,6 @@
-# Employee Attendance System
+<img width="1280" height="723" alt="image" src="https://github.com/user-attachments/assets/143cd6ea-e0ae-4081-8754-3051fd1793ec" /># Employee Attendance System
+<img width="1280" height="723" alt="image" src="https://github.com/user-attachments/assets/e39d09e3-4167-4228-9411-b5528ebf1d12" />
+
 
 A comprehensive employee attendance management system built with React, Node.js, and MongoDB.
 
@@ -14,7 +16,7 @@ A comprehensive employee attendance management system built with React, Node.js,
 - **Employee Management** - Add and manage employees
 - **Attendance Tracking** - Monitor all employee attendance
 - **Leave Management** - Approve/reject leave requests
-- **Reports & Analytics** - Generate attendance reports
+- **Reports & Analytics** - Generate attendance reports(Only UI ; Reports & Analytics planned)
 - **QR Code Generation** - Create QR codes for attendance
 
 ## Tech Stack
@@ -22,7 +24,7 @@ A comprehensive employee attendance management system built with React, Node.js,
 ### Frontend
 - React 18 with TypeScript
 - Tailwind CSS for styling
-- Redux Toolkit for state management
+- Context Api for state management
 - React Router for navigation
 - Lucide React for icons
 
